@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="TestSrv">
+      <UniqueIdentifier>{66e91670-7d54-48d2-b612-4ea02bb30e13}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\DB\TestDB\TestDBSrv.cpp">
+      <Filter>TestSrv</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\DB\TestDB\TestDBSrv.h">
+      <Filter>TestSrv</Filter>
+    </ClInclude>
+    <ClInclude Include="..\DB\TestDB\stdafx.h" />
+  </ItemGroup>
+</Project>

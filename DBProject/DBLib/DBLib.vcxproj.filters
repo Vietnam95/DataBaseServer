@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="TestLib">
+      <UniqueIdentifier>{afb8aa90-eb91-4b80-9857-e5333f4b3d09}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\DB\TestDB\TestDBLib.cpp">
+      <Filter>TestLib</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="..\Common\DBClient.cpp">
+      <Filter>TestLib</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\TCPConnect.cpp">
+      <Filter>TestLib</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\DB\TestDB\TestDBLib.h">
+      <Filter>TestLib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\DBClient.h">
+      <Filter>TestLib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\TCPConnect.h">
+      <Filter>TestLib</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h" />
+  </ItemGroup>
+</Project>

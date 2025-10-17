@@ -1,0 +1,111 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DBServer", "DBServer.vcxproj", "{8BD02486-9049-4045-970E-F3FEAFC4E97A}"
+	ProjectSection(ProjectDependencies) = postProject
+		{D869626C-43D3-4932-90A6-1DBD4997B152} = {D869626C-43D3-4932-90A6-1DBD4997B152}
+		{FB87B7F0-08B6-40FF-8EEC-350930C54E21} = {FB87B7F0-08B6-40FF-8EEC-350930C54E21}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DBLib", "..\DBLib\DBLib.vcxproj", "{D869626C-43D3-4932-90A6-1DBD4997B152}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DBSrv", "..\DBSrv\DBSrv.vcxproj", "{FB87B7F0-08B6-40FF-8EEC-350930C54E21}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DB", "DB", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Class", "Class", "{F42383EE-342E-4514-88DA-FF47A44BD4D9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Interface", "Interface", "{0632AB50-283C-45EB-826F-153D29C2A655}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "TestDB", "TestDB", "{C1BFCD19-4BDE-48FA-8EA4-C27F2687FAB1}"
+	ProjectSection(SolutionItems) = preProject
+		..\DB\TestDB\TestDB.h = ..\DB\TestDB\TestDB.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "TestDB", "TestDB", "{DD5EEFE7-310E-41FF-9EDB-E4A4EEC30010}"
+	ProjectSection(SolutionItems) = preProject
+		..\DB\TestDB\ITestDB.h = ..\DB\TestDB\ITestDB.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Common", "Common", "{6025C881-8EC3-4582-B7FC-CE84F6822E59}"
+	ProjectSection(SolutionItems) = preProject
+		..\Common\Common.h = ..\Common\Common.h
+		..\Common\DBClient.cpp = ..\Common\DBClient.cpp
+		..\Common\DBClient.h = ..\Common\DBClient.h
+		..\Common\PackObj.h = ..\Common\PackObj.h
+		..\Common\stdafx.h = ..\Common\stdafx.h
+		..\Common\TCPConnect.cpp = ..\Common\TCPConnect.cpp
+		..\Common\TCPConnect.h = ..\Common\TCPConnect.h
+		..\Common\XmlArchive.h = ..\Common\XmlArchive.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Msg", "Msg", "{A2591D64-F294-416B-A9EE-F2B3CD302B5D}"
+	ProjectSection(SolutionItems) = preProject
+		..\Msg\MessageDef.h = ..\Msg\MessageDef.h
+		..\Msg\MessageID.h = ..\Msg\MessageID.h
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Process", "..\Process\Process.vcxproj", "{F9FC5D78-F8CE-494E-BE57-22EC41E803F8}"
+	ProjectSection(ProjectDependencies) = postProject
+		{D869626C-43D3-4932-90A6-1DBD4997B152} = {D869626C-43D3-4932-90A6-1DBD4997B152}
+		{FB87B7F0-08B6-40FF-8EEC-350930C54E21} = {FB87B7F0-08B6-40FF-8EEC-350930C54E21}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8BD02486-9049-4045-970E-F3FEAFC4E97A}.Debug|x64.ActiveCfg = Debug|x64
+		{8BD02486-9049-4045-970E-F3FEAFC4E97A}.Debug|x64.Build.0 = Debug|x64
+		{8BD02486-9049-4045-970E-F3FEAFC4E97A}.Debug|x86.ActiveCfg = Debug|Win32
+		{8BD02486-9049-4045-970E-F3FEAFC4E97A}.Debug|x86.Build.0 = Debug|Win32
+		{8BD02486-9049-4045-970E-F3FEAFC4E97A}.Release|x64.ActiveCfg = Release|x64
+		{8BD02486-9049-4045-970E-F3FEAFC4E97A}.Release|x64.Build.0 = Release|x64
+		{8BD02486-9049-4045-970E-F3FEAFC4E97A}.Release|x86.ActiveCfg = Release|Win32
+		{8BD02486-9049-4045-970E-F3FEAFC4E97A}.Release|x86.Build.0 = Release|Win32
+		{D869626C-43D3-4932-90A6-1DBD4997B152}.Debug|x64.ActiveCfg = Debug|x64
+		{D869626C-43D3-4932-90A6-1DBD4997B152}.Debug|x64.Build.0 = Debug|x64
+		{D869626C-43D3-4932-90A6-1DBD4997B152}.Debug|x86.ActiveCfg = Debug|Win32
+		{D869626C-43D3-4932-90A6-1DBD4997B152}.Debug|x86.Build.0 = Debug|Win32
+		{D869626C-43D3-4932-90A6-1DBD4997B152}.Release|x64.ActiveCfg = Release|x64
+		{D869626C-43D3-4932-90A6-1DBD4997B152}.Release|x64.Build.0 = Release|x64
+		{D869626C-43D3-4932-90A6-1DBD4997B152}.Release|x86.ActiveCfg = Release|Win32
+		{D869626C-43D3-4932-90A6-1DBD4997B152}.Release|x86.Build.0 = Release|Win32
+		{FB87B7F0-08B6-40FF-8EEC-350930C54E21}.Debug|x64.ActiveCfg = Debug|x64
+		{FB87B7F0-08B6-40FF-8EEC-350930C54E21}.Debug|x64.Build.0 = Debug|x64
+		{FB87B7F0-08B6-40FF-8EEC-350930C54E21}.Debug|x86.ActiveCfg = Debug|Win32
+		{FB87B7F0-08B6-40FF-8EEC-350930C54E21}.Debug|x86.Build.0 = Debug|Win32
+		{FB87B7F0-08B6-40FF-8EEC-350930C54E21}.Release|x64.ActiveCfg = Release|x64
+		{FB87B7F0-08B6-40FF-8EEC-350930C54E21}.Release|x64.Build.0 = Release|x64
+		{FB87B7F0-08B6-40FF-8EEC-350930C54E21}.Release|x86.ActiveCfg = Release|Win32
+		{FB87B7F0-08B6-40FF-8EEC-350930C54E21}.Release|x86.Build.0 = Release|Win32
+		{F9FC5D78-F8CE-494E-BE57-22EC41E803F8}.Debug|x64.ActiveCfg = Debug|x64
+		{F9FC5D78-F8CE-494E-BE57-22EC41E803F8}.Debug|x64.Build.0 = Debug|x64
+		{F9FC5D78-F8CE-494E-BE57-22EC41E803F8}.Debug|x86.ActiveCfg = Debug|Win32
+		{F9FC5D78-F8CE-494E-BE57-22EC41E803F8}.Debug|x86.Build.0 = Debug|Win32
+		{F9FC5D78-F8CE-494E-BE57-22EC41E803F8}.Release|x64.ActiveCfg = Release|x64
+		{F9FC5D78-F8CE-494E-BE57-22EC41E803F8}.Release|x64.Build.0 = Release|x64
+		{F9FC5D78-F8CE-494E-BE57-22EC41E803F8}.Release|x86.ActiveCfg = Release|Win32
+		{F9FC5D78-F8CE-494E-BE57-22EC41E803F8}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D869626C-43D3-4932-90A6-1DBD4997B152} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{FB87B7F0-08B6-40FF-8EEC-350930C54E21} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{F42383EE-342E-4514-88DA-FF47A44BD4D9} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{0632AB50-283C-45EB-826F-153D29C2A655} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{C1BFCD19-4BDE-48FA-8EA4-C27F2687FAB1} = {F42383EE-342E-4514-88DA-FF47A44BD4D9}
+		{DD5EEFE7-310E-41FF-9EDB-E4A4EEC30010} = {0632AB50-283C-45EB-826F-153D29C2A655}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {09170F09-8650-478B-8602-67A10A31DB3F}
+	EndGlobalSection
+EndGlobal
