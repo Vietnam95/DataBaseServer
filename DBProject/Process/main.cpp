@@ -11,6 +11,51 @@ int main()
 	uint16_t unAge = 0;
 	uint16_t unAgeGet = 0;
 	std::string strNameGet = "NameTest";
+	std::string strName = "PersionTest";
+
+	if (pTestDB->SetData(30, strName))
+	{
+		std::cout << "SetData success" << std::endl;
+	}
+	else
+	{
+		std::cout << "SetData failed" << std::endl;
+	}
+
+	dbclass::Job objJob;
+	dbclass::Job objJobGet;
+	objJob.unYear = 5;
+	objJob.strNameCompany = "CompanyTest";
+	objJob.unSalary = 1500;
+	objJob.lstSkills.push_back("C++");
+	objJob.lstSkills.push_back("Python");
+
+	if (pTestDB->SetJobInfoByName(strName, objJob))
+	{
+		std::cout << "SetJobInfoByName success" << std::endl;
+	}
+	else
+	{
+		std::cout << "SetJobInfoByName failed" << std::endl;
+	}
+
+	if (pTestDB->GetJobInfoByName(strName, objJobGet))
+	{
+		std::cout << "GetJobInfoByName success" << std::endl;
+	}
+	else
+	{
+		std::cout << "GetJobInfoByName failed" << std::endl;
+	}
+	if (pTestDB->Store())
+	{
+		std::cout << "Store success" << std::endl;
+	}
+	else
+	{
+		std::cout << "Store failed" << std::endl;
+	}
+#if 0
 	for (int i = 0; i < 100; ++i)
 	{
 		if (pTestDB->Init())
@@ -52,7 +97,7 @@ int main()
 			std::cout << "Store failed" << std::endl;
 		}
 	}
-
+#endif
 	while (true)
 	{
 

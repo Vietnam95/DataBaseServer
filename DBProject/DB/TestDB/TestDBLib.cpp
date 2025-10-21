@@ -37,5 +37,17 @@ namespace dblib
 		m_pDBClient->call(GetDBName(), dbi::func::testdb::GetData, blRet, unAge, strName);
 		return blRet;
 	}
+	bool TestDBLib::SetJobInfoByName(const std::string& strName, const dbclass::Job& objJob)
+	{
+		bool blRet = false;
+		m_pDBClient->call(GetDBName(), dbi::func::testdb::SetJobInfoByName, blRet, strName, objJob);
+		return blRet;
+	}
+	bool TestDBLib::GetJobInfoByName(const std::string& strName, dbclass::Job& objJob)
+	{
+		bool blRet = false;
+		m_pDBClient->call(GetDBName(), dbi::func::testdb::GetJobInfoByName, blRet, strName, objJob);
+		return blRet;
+	}
 
 }

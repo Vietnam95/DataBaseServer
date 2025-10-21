@@ -27,6 +27,8 @@ namespace dbsrv
 		m_lstDispatchTable[dbi::func::testdb::Load] = std::bind(&TestDBSrv::handlerLoad, this, std::placeholders::_1, std::placeholders::_2);
 		m_lstDispatchTable[dbi::func::testdb::SetData] = std::bind(&TestDBSrv::handlerSetData, this, std::placeholders::_1, std::placeholders::_2);
 		m_lstDispatchTable[dbi::func::testdb::GetData] = std::bind(&TestDBSrv::handlerGetData, this, std::placeholders::_1, std::placeholders::_2);
+		m_lstDispatchTable[dbi::func::testdb::SetJobInfoByName] = std::bind(&TestDBSrv::handlerSetJobInfoByName, this, std::placeholders::_1, std::placeholders::_2);
+		m_lstDispatchTable[dbi::func::testdb::GetJobInfoByName] = std::bind(&TestDBSrv::handlerGetJobInfoByName, this, std::placeholders::_1, std::placeholders::_2);
 	}
 	bool TestDBSrv::onRecvDBCall(const std::string& funcName, PackArray& sendArr, PackArray& recvArr)
 	{
@@ -109,6 +111,32 @@ namespace dbsrv
 		return blRet;
 	}
 
+	bool TestDBSrv::handlerSetJobInfoByName(PackArray& sendArr, PackArray& recvArr)
+	{
+		bool blRet;
+		std::string strName;
+		dbclass::Job objJob;
+		common::pop(sendArr, blRet, strName, objJob);
+
+		blRet = SetJobInfoByName(strName, objJob);
+
+		common::push(recvArr, blRet, strName, objJob);
+		return blRet;
+	}
+
+	bool TestDBSrv::handlerGetJobInfoByName(PackArray& sendArr, PackArray& recvArr)
+	{
+		bool blRet;
+		std::string strName;
+		dbclass::Job objJob;
+		common::pop(sendArr, blRet, strName, objJob);
+
+		blRet = GetJobInfoByName(strName, objJob);
+
+		common::push(recvArr, blRet, strName, objJob);
+		return blRet;
+	}
+
 	bool TestDBSrv::Init()
 	{
 		m_objTestDB.clear();
@@ -134,5 +162,23 @@ namespace dbsrv
 		unAge = m_objTestDB.objPersion.unAge;
 		strName = m_objTestDB.objPersion.strName;
 		return true;
+	}
+	bool TestDBSrv::SetJobInfoByName(const std::string& strName, const dbclass::Job& objJob)
+	{
+		if (m_objTestDB.objPersion.strName == strName)
+		{
+			m_objTestDB.objPersion.objJob = objJob;
+			return true;
+		}
+		return false;
+	}
+	bool TestDBSrv::GetJobInfoByName(const std::string& strName, dbclass::Job& objJob)
+	{
+		if (m_objTestDB.objPersion.strName == strName)
+		{
+			objJob = m_objTestDB.objPersion.objJob;
+			return true;
+		}
+		return false;
 	}
 }

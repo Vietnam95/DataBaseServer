@@ -2,6 +2,7 @@
 #include "stdafx.h"
 #include "../../Common/DBClient.h"
 #include "ITestDB.h"
+#include "TestDB.h"
 
 namespace dblib
 {
@@ -15,6 +16,8 @@ namespace dblib
 		virtual bool Load() override;
 		virtual bool SetData(const uint16_t unAge, const std::string& strName) override;
 		virtual bool GetData(uint16_t& unAge, std::string& strName) override;
+		virtual bool SetJobInfoByName(const std::string& strName, const dbclass::Job& objJob) override;
+		virtual bool GetJobInfoByName(const std::string& strName, dbclass::Job& objJob) override;
 
 	protected:
 		std::shared_ptr<DBClient> m_pDBClient;
