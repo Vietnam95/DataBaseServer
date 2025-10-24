@@ -1,0 +1,31 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug DBServer (Debug x64)",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}\\DBServer\\x64\\Debug\\DBServer.exe",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}\\DBServer",
+      "environment": [],
+      "externalConsole": false,
+      "preLaunchTask": "Build Solution (Debug x64)",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Debug Process (Debug x64)",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}\\DBServer\\x64\\Debug\\Process.exe",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}\\DBServer",
+      "environment": [],
+      "externalConsole": false,
+      "preLaunchTask": "Build Solution (Debug x64)",
+      "console": "integratedTerminal"
+    }
+  ]
+}
